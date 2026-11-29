@@ -1,9 +1,15 @@
-# 副业雷达 / SideHustle Radar · 第0006期（2026-11-27）
+# 搞钱雷达 · 第0006期（2026-11-29）
+**1. 手机远程接管电脑AI编程任务工具**
+> 一位开发者在 V2EX 分享自己做的小工具，让用户出门后用手机远程操控电脑上的 Codex、Claude Code、DSH 和 Antigravity 等 AI 编程任务，相当于把本地 AI 编程环境搬到手机上继续跑。核心卖点是远程接管、随时查看进度，适合经常离开电脑但不想中断 AI 编码的人。 ｜ 程序员买家为省时间付费订阅 ｜ 第一步：V2EX发帖引流，微信收款卖激活码 ｜ 难度中
+> 来源：V2EX · 分享创造 · <https://www.v2ex.com/t/1260649>
 
-**1. The USAID Files**
-> （原文无摘要，点链接看原帖）
-> 来源：Hacker News · <https://reclaimthenet.org/usaid-files>
+**2. 小虾云端OpenClaw上线三端**
+> 开发者做的小虾是云端 OpenClaw 平台，三个月内迭代出 Chrome 插件、云电脑桌面和微信小程序三端。用户可在浏览器、云端桌面和微信里直接调用 AI 智能体完成任务，降低本地部署门槛。作者靠持续更新积累用户，走的是云端 AI 工具订阅路线。 ｜ 想用AI智能体的普通用户付订阅费 ｜ 第一步：微信小程序上架，公众号推文引流 ｜ 难度高
+> 来源：V2EX · 分享创造 · <https://www.v2ex.com/t/1258510>
 
-**2. AI agents now control part of DeepMind's compute for Gemini experiments**
-> （原文无摘要，点链接看原帖）
-> 来源：Hacker News · <https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant>
+**3. Rust写的低内存快速启动器**
+> 开发者用 Rust 写了一个快速启动器，支持插件扩展、功能多样，最大亮点是内存占用极低，适合长期后台常驻。相比同类工具更轻量，面向追求效率和低资源占用的 Windows 用户，目前以开源形式发布在 V2EX 求反馈。 ｜ 效率工具爱好者买断或打赏 ｜ 第一步：V2EX发帖，闲鱼卖定制插件 ｜ 难度中
+> 来源：V2EX · 分享创造 · <https://www.v2ex.com/t/1260597>
+
+---
+🔒 还有 6 条在完整版，￥39/月：#
