@@ -1,29 +1,29 @@
 {
   "site": "搞钱雷达",
-  "issue": 6,
-  "day": "2026-11-29",
-  "generated_at": 1795911168,
+  "issue": 7,
+  "day": "2026-11-30",
+  "generated_at": 1795997808,
   "free": [
     {
-      "title": "手机远程接管电脑AI编程任务工具",
-      "url": "https://www.v2ex.com/t/1260649",
-      "summary": "一位开发者在 V2EX 分享自己做的小工具，让用户出门后用手机远程操控电脑上的 Codex、Claude Code、DSH 和 Antigravity 等 AI 编程任务，相当于把本地 AI 编程环境搬到手机上继续跑。核心卖点是远程接管、随时查看进度，适合经常离开电脑但不想中断 AI 编码的人。",
+      "title": "离音播放器更新，抽永久会员",
+      "url": "https://www.v2ex.com/t/1260798",
+      "summary": "开发者更新了本地音乐播放器离音 1.7.5，支持 iPhone、iPad 和 Apple 芯片 Mac，主打无广告、无订阅、无追踪，可通过 Wi-Fi 拖歌导入，支持 APE、FLAC、DSD 格式和 10 段均衡器，并在 V2EX 发帖抽奖送永久会员码。",
       "source": "V2EX · 分享创造",
-      "score": 3.6586
+      "score": 5.0056
     },
     {
-      "title": "小虾云端OpenClaw上线三端",
-      "url": "https://www.v2ex.com/t/1258510",
-      "summary": "开发者做的小虾是云端 OpenClaw 平台，三个月内迭代出 Chrome 插件、云电脑桌面和微信小程序三端。用户可在浏览器、云端桌面和微信里直接调用 AI 智能体完成任务，降低本地部署门槛。作者靠持续更新积累用户，走的是云端 AI 工具订阅路线。",
+      "title": "Hindsight 屏幕时间统计更新",
+      "url": "https://www.v2ex.com/t/1260795",
+      "summary": "开源项目 Hindsight 更新到 v0.13，是一款电脑屏幕使用时间统计工具，新增多台电脑数据合并、本地 AI 自动生成日报、灵动岛显示和插件系统，官网可直接在线试玩，代码开源。",
       "source": "V2EX · 分享创造",
-      "score": 3.5868
+      "score": 4.9049
     },
     {
-      "title": "Rust写的低内存快速启动器",
-      "url": "https://www.v2ex.com/t/1260597",
-      "summary": "开发者用 Rust 写了一个快速启动器，支持插件扩展、功能多样，最大亮点是内存占用极低，适合长期后台常驻。相比同类工具更轻量，面向追求效率和低资源占用的 Windows 用户，目前以开源形式发布在 V2EX 求反馈。",
+      "title": "Chrome 插件挖网站优化点",
+      "url": "https://www.v2ex.com/t/1244859",
+      "summary": "开发者做了一个 Chrome 插件，帮用户挖掘网站可优化的点，可自由接入各类智能体模型来分析页面，适合做 SEO 和转化率优化的人使用，在 V2EX 发帖推广。",
       "source": "V2EX · 分享创造",
-      "score": 3.4437
+      "score": 4.3597
     }
   ],
   "paid_count": 6,

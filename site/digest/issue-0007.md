@@ -1,17 +1,15 @@
-# 副业雷达 / SideHustle Radar · 第0007期（2026-11-27）
+# 搞钱雷达 · 第0007期（2026-11-30）
+**1. 离音播放器更新，抽永久会员**
+> 开发者更新了本地音乐播放器离音 1.7.5，支持 iPhone、iPad 和 Apple 芯片 Mac，主打无广告、无订阅、无追踪，可通过 Wi-Fi 拖歌导入，支持 APE、FLAC、DSD 格式和 10 段均衡器，并在 V2EX 发帖抽奖送永久会员码。 ｜ 想本地听无损音乐的 iPhone 用户 ｜ 第一步：在闲鱼卖激活码，小红书发体验笔记引流 ｜ 难度中
+> 来源：V2EX · 分享创造 · <https://www.v2ex.com/t/1260798>
 
-**1. Hard Drive pricing has gotten bad**
-> 硬盘涨价潮下，囤货转卖或帮人代购赚差价正当时。
-> 来源：Hacker News · <https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up>
+**2. Hindsight 屏幕时间统计更新**
+> 开源项目 Hindsight 更新到 v0.13，是一款电脑屏幕使用时间统计工具，新增多台电脑数据合并、本地 AI 自动生成日报、灵动岛显示和插件系统，官网可直接在线试玩，代码开源。 ｜ 想管理员工电脑效率的老板 ｜ 第一步：在公众号写效率工具测评，接定制开发 ｜ 难度中
+> 来源：V2EX · 分享创造 · <https://www.v2ex.com/t/1260795>
 
-**2. PinShell：一款写给 AI 的趣应用**
-> 给AI用的趣味工具，可做AI应用插件或引流变现。
-> 来源：V2EX 分享创造 · <https://www.v2ex.com/t/1260191>
+**3. Chrome 插件挖网站优化点**
+> 开发者做了一个 Chrome 插件，帮用户挖掘网站可优化的点，可自由接入各类智能体模型来分析页面，适合做 SEO 和转化率优化的人使用，在 V2EX 发帖推广。 ｜ 需要提升网站转化的站长和老板 ｜ 第一步：在知乎写 SEO 教程，引流卖插件会员 ｜ 难度中
+> 来源：V2EX · 分享创造 · <https://www.v2ex.com/t/1244859>
 
-**3. 最近 Antigravity 重置太频繁了，于是我上线了一个 Agy Reset 重置信号监测站，让你不错过每一次重置，且本贴随楼抽 50 位评论者每位赠送 50$V2EX**
-> 盯紧重置信号抢额度，顺带抽奖薅50美元代币。
-> 来源：V2EX 分享创造 · <https://www.v2ex.com/t/1260187>
-
-**4. Curiosity Is No Solo Act**
-> 好奇心靠协作放大，可做社群共创内容变现。
-> 来源：Hacker News · <https://thereader.mitpress.mit.edu/curiosity-is-no-solo-act>
+---
+🔒 还有 6 条在完整版，￥39/月：#
