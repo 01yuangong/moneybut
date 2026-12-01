@@ -1,20 +1,15 @@
-# 副业雷达 / SideHustle Radar · 第0008期（2026-11-27）
+# 搞钱雷达 · 第0008期（2026-12-01）
+**1. 两张照片生成电梯短片的小工具**
+> V2EX 用户做了个叫 365 Elevator 的小工具，上传两张照片就能生成一段电梯场景的短片，属于轻量创意玩法。作者发帖分享求反馈，没提收费。这类工具门槛不高，靠趣味性吸引人，适合做成小程序或网页版，用免费额度引流、付费解锁高清或去水印。 ｜ 想发朋友圈和短视频的普通用户 ｜ 第一步：小红书发效果视频引流，微信小程序收会员费 ｜ 难度中
+> 来源：V2EX · 分享创造 · <https://www.v2ex.com/t/1261108>
 
-**1. OpenHarness – Build customizable agents as single-binary, OpenAI-compatible APIs**
-> 暂无变现路径 ｜ 第一步：在GitHub搜OpenHarness，跑通示例并写体验帖 ｜ 难度高
-> 来源：HN · 赚钱关键词 · <https://openharness.prakhargurunani.com>
+**2. B站评论区屏蔽插件，专治AI文案**
+> V2EX 用户开发了一款 B 站专属屏蔽插件，专门过滤评论区里的大肥鱼式刷屏评论和 AI 生成的文案，作者发帖喊话宣战。插件本身免费开源，但说明用户对清爽浏览体验有强需求，可延伸做多平台内容过滤、付费定制规则包，或靠插件引流做内容。 ｜ 嫌评论区刷屏的B站重度用户 ｜ 第一步：B站发演示视频引流，微信收定制规则费 ｜ 难度中
+> 来源：V2EX · 分享创造 · <https://www.v2ex.com/t/1261030>
 
-**2. The Last Boring Slide**
-> 暂无变现路径 ｜ 第一步：打开链接看内容，判断能否写成教程 ｜ 难度高
-> 来源：HN · 赚钱关键词 · <https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah>
-
-**3. Show HN: I Built 90s Style Low Cost Ads Concept with Rotate Ad Exchange**
-> 广告互换平台抽成或会员费 ｜ 第一步：在HN帖下留言，找作者谈帮做落地页 ｜ 难度中
-> 来源：HN · 赚钱关键词 · <https://rotate.ad>
-
-**4. How I Made Mezo's Documentation Agent-Ready**
-> 企业付费请人做文档AI适配 ｜ 第一步：在LinkedIn发帖，展示帮文档做AI可读改造 ｜ 难度中
-> 来源：HN · 赚钱关键词 · <https://0xdezman.cv/blog/how-i-made-mezo-documentation-agent-ready>
+**3. 超级日记升到2.5.0还送永久版码**
+> 有开发者把超级日记 App 从 2.2 直接升到 2.5.0，新增 iCloud 同步、双端离线 AI、口述历史建档、Wi-Fi 传日记等功能，并在 V2EX 发帖补送一批永久版兑换码做推广。这是典型独立开发者靠功能迭代加送码拉新，再引导用户付费买断或订阅。 ｜ 有记日记习惯的苹果和安卓用户 ｜ 第一步：V2EX送码引流，App内卖永久版和订阅 ｜ 难度高
+> 来源：V2EX · 分享创造 · <https://www.v2ex.com/t/1260837>
 
 ---
-🔒 还有 2 条在付费版，￥9.9/月：https://afdian.com/a/sidehustleradar
+🔒 还有 6 条在完整版，￥39/月：#
