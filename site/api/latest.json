@@ -1,31 +1,31 @@
 {
   "site": "搞钱雷达",
-  "issue": 12,
-  "day": "2026-12-05",
-  "generated_at": 1796430393,
+  "issue": 13,
+  "day": "2026-12-06",
+  "generated_at": 1796515954,
   "free": [
     {
-      "title": "开源插件过目管理多个AI标签页",
-      "url": "https://www.v2ex.com/t/1262315",
-      "summary": "V2EX 用户开发了一款开源 Chrome/Edge 浏览器插件「过目」，用来集中管理多个 AI 对话标签页，解决同时开一堆 AI 网页来回切换混乱的问题。插件免费开源，作者发帖征集使用反馈。",
+      "title": "AI自动找副业点子的B计划站",
+      "url": "https://www.v2ex.com/t/1262433",
+      "summary": "V2EX 用户上线「B 计划」灵感站，用 AI 自动搜集各种有意思的副业和轻创业点子，供大家定期浏览。作者没有披露具体技术栈和盈利方式，目前更像一个内容聚合入口，靠持续更新吸引想搞副业的人回访。",
       "source": "V2EX · 分享创造",
-      "score": 4.1452
+      "score": 5.2946
     },
     {
-      "title": "失业后我用AI做了个人生指南网站",
-      "url": "https://www.v2ex.com/t/1262307",
-      "summary": "一位失业的 V2EX 用户用 AI 做了个网站，其中「人生指南」栏目是他比较喜欢的部分，用 AI 给人生问题提供建议。作者发帖分享，网站刚上线，靠个人开发完成。",
+      "title": "给T3 Code做9套QQ怀旧主题",
+      "url": "https://www.v2ex.com/t/1262451",
+      "summary": "V2EX 用户嫌 AI 编程工具界面都是黑灰极简风，给 T3 Code 做了 9 套 QQ 怀旧主题，复刻早年 QQ 的配色和视觉风格。属于个人兴趣改造，作者未提收费，但主题包本身可打包分发，吸引怀旧程序员群体。",
       "source": "V2EX · 分享创造",
-      "score": 4.1425
+      "score": 4.5551
     },
     {
-      "title": "用豆包给V2EX写了个AI插件",
-      "url": "https://www.v2ex.com/t/1262313",
-      "summary": "V2EX 用户借助字节的豆包 AI 编程，给论坛 magpie 写了一个 V2EX AI 插件，把 AI 能力嵌进论坛浏览场景。作者发帖展示成果，属于个人业余开发的小工具。",
+      "title": "Tapslate安卓全屏AI翻译免费上线",
+      "url": "https://www.v2ex.com/t/1262465",
+      "summary": "开发者做了安卓全屏 AI 翻译工具 Tapslate，点一下悬浮球就能整屏原位翻译，不用截图跳转，支持 35 种语言，免费提供。适合看外文 App、网页和游戏，靠免费工具积累用户后可做增值或引流。",
       "source": "V2EX · 分享创造",
-      "score": 4.1203
+      "score": 4.1838
     }
   ],
-  "paid_count": 6,
+  "paid_count": 5,
   "subscribe": "#"
 }
