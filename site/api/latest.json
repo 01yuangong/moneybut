@@ -1,31 +1,31 @@
 {
   "site": "搞钱雷达",
-  "issue": 13,
-  "day": "2026-12-06",
-  "generated_at": 1796515954,
+  "issue": 14,
+  "day": "2026-12-07",
+  "generated_at": 1796602542,
   "free": [
     {
-      "title": "AI自动找副业点子的B计划站",
-      "url": "https://www.v2ex.com/t/1262433",
-      "summary": "V2EX 用户上线「B 计划」灵感站，用 AI 自动搜集各种有意思的副业和轻创业点子，供大家定期浏览。作者没有披露具体技术栈和盈利方式，目前更像一个内容聚合入口，靠持续更新吸引想搞副业的人回访。",
+      "title": "离音播放器送永久会员码",
+      "url": "https://www.v2ex.com/t/1262604",
+      "summary": "开发者做了离音 1.7.6 本地音乐播放器，支持 iPhone、iPad 和 Apple 芯片 Mac，无广告、无订阅、无追踪，可通过 Wi-Fi 拖歌，支持 APE、FLAC、DSD 格式和 10 段均衡器，并在 V2EX 发帖赠送永久会员码做推广。",
       "source": "V2EX · 分享创造",
-      "score": 5.2946
+      "score": 5.0584
     },
     {
-      "title": "给T3 Code做9套QQ怀旧主题",
-      "url": "https://www.v2ex.com/t/1262451",
-      "summary": "V2EX 用户嫌 AI 编程工具界面都是黑灰极简风，给 T3 Code 做了 9 套 QQ 怀旧主题，复刻早年 QQ 的配色和视觉风格。属于个人兴趣改造，作者未提收费，但主题包本身可打包分发，吸引怀旧程序员群体。",
+      "title": "Godot加AI助手打包方案",
+      "url": "https://www.v2ex.com/t/1262601",
+      "summary": "有开发者在 V2EX 分享把 Godot 游戏引擎、ai-godot、Cline 编程助手和 sand3d 打包在一起的方案，方便用 AI 辅助做 3D 游戏开发，降低独立开发者从写代码到出原型的门槛。",
       "source": "V2EX · 分享创造",
-      "score": 4.5551
+      "score": 4.2116
     },
     {
-      "title": "Tapslate安卓全屏AI翻译免费上线",
-      "url": "https://www.v2ex.com/t/1262465",
-      "summary": "开发者做了安卓全屏 AI 翻译工具 Tapslate，点一下悬浮球就能整屏原位翻译，不用截图跳转，支持 35 种语言，免费提供。适合看外文 App、网页和游戏，靠免费工具积累用户后可做增值或引流。",
+      "title": "Hakimem本地记忆插件",
+      "url": "https://www.v2ex.com/t/1262594",
+      "summary": "开发者给反重力（Antigravity）做了零依赖本地记忆插件 Hakimem，解决每次开新对话都要重新交代背景的痛点，让 AI 编程助手能记住之前的上下文，本地存储不依赖外部服务。",
       "source": "V2EX · 分享创造",
-      "score": 4.1838
+      "score": 3.7638
     }
   ],
-  "paid_count": 5,
+  "paid_count": 6,
   "subscribe": "#"
 }
