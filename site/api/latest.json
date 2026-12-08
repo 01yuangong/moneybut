@@ -1,31 +1,31 @@
 {
   "site": "搞钱雷达",
-  "issue": 14,
-  "day": "2026-12-07",
-  "generated_at": 1796602542,
+  "issue": 15,
+  "day": "2026-12-08",
+  "generated_at": 1796689243,
   "free": [
     {
-      "title": "离音播放器送永久会员码",
-      "url": "https://www.v2ex.com/t/1262604",
-      "summary": "开发者做了离音 1.7.6 本地音乐播放器，支持 iPhone、iPad 和 Apple 芯片 Mac，无广告、无订阅、无追踪，可通过 Wi-Fi 拖歌，支持 APE、FLAC、DSD 格式和 10 段均衡器，并在 V2EX 发帖赠送永久会员码做推广。",
+      "title": "纯前端免费工具箱 XYUtil 收录 670 多工具",
+      "url": "https://www.v2ex.com/t/1262927",
+      "summary": "V2EX 用户做了个纯前端免费工具箱 XYUtil，收录 670 多个小工具，PDF 处理全程零上传、在浏览器本地完成，还配了交互式 AI Agent 图解指南。免注册直接用，靠口碑在社区传播，适合做流量入口。",
       "source": "V2EX · 分享创造",
-      "score": 5.0584
+      "score": 5.0502
     },
     {
-      "title": "Godot加AI助手打包方案",
-      "url": "https://www.v2ex.com/t/1262601",
-      "summary": "有开发者在 V2EX 分享把 Godot 游戏引擎、ai-godot、Cline 编程助手和 sand3d 打包在一起的方案，方便用 AI 辅助做 3D 游戏开发，降低独立开发者从写代码到出原型的门槛。",
+      "title": "AI 上线纯本地邮箱提取工具",
+      "url": "https://www.v2ex.com/t/1262917",
+      "summary": "有开发者用 Antigravity 配合 Cloudflare 部署了一个纯本地运行的邮箱提取工具，数据不上传服务器，主打隐私安全。这类小工具开发门槛低，适合做成网页版免费引流，再卖批量处理或定制版本。",
       "source": "V2EX · 分享创造",
-      "score": 4.2116
+      "score": 4.6218
     },
     {
-      "title": "Hakimem本地记忆插件",
-      "url": "https://www.v2ex.com/t/1262594",
-      "summary": "开发者给反重力（Antigravity）做了零依赖本地记忆插件 Hakimem，解决每次开新对话都要重新交代背景的痛点，让 AI 编程助手能记住之前的上下文，本地存储不依赖外部服务。",
+      "title": "Swift 写的 Mac 代理工具 Pax Connect",
+      "url": "https://www.v2ex.com/t/1262885",
+      "summary": "开发者用 Swift 6 加 sing-box 写了开源 Mac 代理与 AI 用量统计工具 Pax Connect，已发到 v1.0.2，支持 brew 一键安装。开源项目本身不收费，但可做付费定制、企业内网部署或引流卖教程。",
       "source": "V2EX · 分享创造",
-      "score": 3.7638
+      "score": 4.0172
     }
   ],
-  "paid_count": 6,
+  "paid_count": 5,
   "subscribe": "#"
 }
