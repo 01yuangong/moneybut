@@ -1,31 +1,31 @@
 {
   "site": "搞钱雷达",
-  "issue": 15,
-  "day": "2026-12-08",
-  "generated_at": 1796689243,
+  "issue": 16,
+  "day": "2026-12-09",
+  "generated_at": 1796776066,
   "free": [
     {
-      "title": "纯前端免费工具箱 XYUtil 收录 670 多工具",
-      "url": "https://www.v2ex.com/t/1262927",
-      "summary": "V2EX 用户做了个纯前端免费工具箱 XYUtil，收录 670 多个小工具，PDF 处理全程零上传、在浏览器本地完成，还配了交互式 AI Agent 图解指南。免注册直接用，靠口碑在社区传播，适合做流量入口。",
+      "title": "Mac 离线 Word 脱敏工具，改完 AI 一键还原",
+      "url": "https://www.v2ex.com/t/1263215",
+      "summary": "V2EX 用户做了个 Mac 上的 Word 文档脱敏工具，全程本地离线运行，不上传云端。用法是先把文档里的敏感信息替换掉再发给 AI 处理，AI 改完后再一键还原成原文。适合需要拿 AI 改合同、简历、内部资料又怕泄密的人，作者在帖子里征集反馈。",
       "source": "V2EX · 分享创造",
-      "score": 5.0502
+      "score": 5.0488
     },
     {
-      "title": "AI 上线纯本地邮箱提取工具",
-      "url": "https://www.v2ex.com/t/1262917",
-      "summary": "有开发者用 Antigravity 配合 Cloudflare 部署了一个纯本地运行的邮箱提取工具，数据不上传服务器，主打隐私安全。这类小工具开发门槛低，适合做成网页版免费引流，再卖批量处理或定制版本。",
+      "title": "Mac 菜单栏看 AI 订阅额度的小工具",
+      "url": "https://www.v2ex.com/t/1263175",
+      "summary": "有开发者在 Mac 菜单栏做了个小工具，能随时查看自己各个 AI 订阅的额度还剩多少，不用逐个打开网页查。面向同时订了多个 AI 服务的重度用户，解决额度用超或浪费的痛点。目前是免费轮子，作者在 V2EX 发帖介绍。",
       "source": "V2EX · 分享创造",
-      "score": 4.6218
+      "score": 3.9192
     },
     {
-      "title": "Swift 写的 Mac 代理工具 Pax Connect",
-      "url": "https://www.v2ex.com/t/1262885",
-      "summary": "开发者用 Swift 6 加 sing-box 写了开源 Mac 代理与 AI 用量统计工具 Pax Connect，已发到 v1.0.2，支持 brew 一键安装。开源项目本身不收费，但可做付费定制、企业内网部署或引流卖教程。",
+      "title": "打字氛围小工具破百下载，送三款限定皮肤",
+      "url": "https://www.v2ex.com/t/1263202",
+      "summary": "一位开发者做的打字氛围小工具下载量突破 100 次，为此做了三款限定皮肤免费送给 V2EX 用户。工具主打打字时的视觉氛围感，属于轻量桌面美化类产品，靠皮肤和口碑拉新，作者在帖子里发兑换方式。",
       "source": "V2EX · 分享创造",
-      "score": 4.0172
+      "score": 3.5769
     }
   ],
-  "paid_count": 5,
+  "paid_count": 6,
   "subscribe": "#"
 }
