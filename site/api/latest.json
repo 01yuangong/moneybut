@@ -1,29 +1,29 @@
 {
   "site": "搞钱雷达",
-  "issue": 20,
-  "day": "2026-12-13",
-  "generated_at": 1797122021,
+  "issue": 21,
+  "day": "2026-12-14",
+  "generated_at": 1797207946,
   "free": [
     {
-      "title": "开源浏览器版CAD工具支持AI自动化",
-      "url": "https://www.v2ex.com/t/1264192",
-      "summary": "有开发者在 V2EX 分享一款开源、AutoCAD 风格的 CAD 工具，可直接在浏览器里在线使用，还支持 AI Agent 自动化操作，比如让 AI 读取图纸、批量执行绘图命令。项目开源免费，适合做二次开发或私有化部署，对不想买商业 CAD 授权的小团队和个人有吸引力。",
+      "title": "macOS 备份工具 Arklet 更新送 Pro 码",
+      "url": "https://www.v2ex.com/t/1264242",
+      "summary": "V2EX 用户发布 macOS 加密备份工具 Arklet 0.5.0 版，新增 Apple 照片冷备份、压缩限速和快照对比功能，帖子还送 Pro 买断兑换码。作者靠独立开发积累用户，用免费码在论坛拉新，后续靠 Pro 买断收费。",
       "source": "V2EX · 分享创造",
-      "score": 4.6372
+      "score": 4.2827
     },
     {
-      "title": "一键清除照片AI标签的小工具",
-      "url": "https://www.v2ex.com/t/1264193",
-      "summary": "有开发者在 V2EX 做了个小工具，能查看照片里哪段隐藏元数据让 Instagram 给内容打上「AI info」标签，并可在浏览器里直接清除这些数据。对做图、做视频的创作者来说，能避免作品被平台误标成 AI 生成，工具轻量、即开即用。",
+      "title": "我用 AI 实现多年前的老理想",
+      "url": "https://www.v2ex.com/t/1264357",
+      "summary": "V2EX 用户发帖讲自己用 AI 写代码不是为了做新工具，而是去实现多年前的老理想，分享借助 AI 把旧想法落地的过程。这类内容容易吸引同好，可沉淀成教程或社群，再卖课程、模板或接定制开发。",
       "source": "V2EX · 分享创造",
-      "score": 3.6721
+      "score": 4.0837
     },
     {
-      "title": "开源邮箱客户端NexusMail自动填验证码",
-      "url": "https://www.v2ex.com/t/1264164",
-      "summary": "有开发者开源了 NexusMail，一款 macOS 和 iOS 原生邮箱客户端，主打邮件验证码自动复制、一键填入，并接入 Apple 原生消息通道 APNs 做实时推送。适合经常收验证码、嫌系统邮件 App 难用的用户，代码开源可自行编译或二次开发。",
+      "title": "在线音视频转文字工具 Transcribe 1",
+      "url": "https://www.v2ex.com/t/1264385",
+      "summary": "有开发者做了在线音视频转文字工具 Transcribe 1，上传音视频即可转写并导出 SRT 字幕文件，适合做字幕、会议记录。工具免费引流，可对长音频、批量转写收会员费，或接企业定制。",
       "source": "V2EX · 分享创造",
-      "score": 3.6675
+      "score": 4.0272
     }
   ],
   "paid_count": 6,
