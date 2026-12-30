@@ -1,29 +1,29 @@
 {
   "site": "搞钱雷达",
-  "issue": 36,
-  "day": "2026-12-29",
-  "generated_at": 1798519705,
+  "issue": 37,
+  "day": "2026-12-30",
+  "generated_at": 1798601998,
   "free": [
     {
-      "title": "开源工具加速AI写Java单测",
-      "url": "https://www.v2ex.com/t/1268359",
-      "summary": "一位开发者在 V2EX 分享了自己做的开源工具，专门加速 AI 写 Java 代码时的单元测试流程，并在 133 个开源项目上做了实测验证。工具免费开源，作者靠技术口碑积累影响力，后续可承接企业定制或提供付费技术支持。",
-      "source": "V2EX · 分享创造",
-      "score": 4.8168
-    },
-    {
-      "title": "RockDesk让AI并行打包6个平台",
-      "url": "https://www.v2ex.com/t/1268397",
-      "summary": "团队用自研远控工具 RockDesk，让一个 AI Agent 并行完成 6 个平台安装包的编译、测试和上线，展示了自动化发布流水线的效率。工具本身可对外授权，也可帮中小团队做多平台打包代运营。",
-      "source": "V2EX · 分享创造",
-      "score": 4.8141
-    },
-    {
-      "title": "AI短剧抢走手游氪金，普通人可切入",
-      "url": "https://www.huxiu.com/article/4917944.html?f=rss",
-      "summary": "文娱价值官分析 AppMagic 数据，2026 年全球手游收入榜前十的氪金量大幅下滑，文章把原因指向 AI 短剧抢走了用户时间和注意力。对普通人来说，AI 短剧制作和分发本身就是一条可切入的内容变现赛道。",
+      "title": "美军空袭后古巴雪茄生意被搅乱",
+      "url": "https://www.huxiu.com/article/4918315.html?f=rss",
+      "summary": "深潮TechFlow文章讲美军空袭哈瓦那港、古巴宣布与美国断交后，全球资本市场动荡，并盘点古巴被封锁六十多年后唯一还能影响全球价格的商品是雪茄，还提到陈志搅乱古巴雪茄生意。",
       "source": "虎嗅",
       "score": 4.3769
+    },
+    {
+      "title": "试了一周AI视频UP主，超出认知",
+      "url": "https://www.v2ex.com/t/1268671",
+      "summary": "一位V2EX网友分享自己尝试当了一周AI视频创作UP主的经历，说实际体验超出认知，涉及选题、生成、剪辑和发布全流程，但没给出具体收入数字。",
+      "source": "V2EX · 分享创造",
+      "score": 4.2814
+    },
+    {
+      "title": "开源Rust工程制图引擎SpecDraw",
+      "url": "https://www.v2ex.com/t/1268700",
+      "summary": "V2EX网友开源了纯Rust写的AI原生工程制图引擎SpecDraw v1.0，支持8项确定性几何质检、9种代码转图、Git架构可视化Diff和原生桌面端，面向开发者免费开放。",
+      "source": "V2EX · 分享创造",
+      "score": 4.1845
     }
   ],
   "paid_count": 6,
